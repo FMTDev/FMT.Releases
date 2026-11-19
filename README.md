@@ -44,7 +44,7 @@ Please be aware some game support was deprecated. See the notes field for more i
 | BATTLEFIELD 4| PC           | 0%           |  |
 | BATTLEFIELD 5| PC           | 0%           |  |
 | BATTLEFIELD 6| PC           | 0%           |  |
-| CFB 27       | PC           | 50%          | READ-ONLY [PRO Edition Only until Full Release] |
+| CFB 27       | PC           | 50%          |  |
 | Dead Space   | PC           | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-25.17.9240.24186)    |
 | Dragon Age:VG| PC           | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-25.17.9240.24186)    |
 | FC 24        | PC           | 100%         |                 |
@@ -54,7 +54,7 @@ Please be aware some game support was deprecated. See the notes field for more i
 | FC 25        | Switch       | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-26.10.9654.14105)    |
 | FC 25        | PS4          | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-26.10.9654.14105)    |
 | FC 26        | PC           | 100%         | |
-| FC 27        | PC           | 100%         | READ-ONLY [PRO Edition Only until Full Release] |
+| FC 27        | PC           | 100%         | |
 | FIFA 17      | PC           | 50%          | EXPERIMENTAL    |
 | FIFA 18      | PC           | 25%          | EXPERIMENTAL    |
 | FIFA 19      | PC           | 0%           | NO PROFILE      |
@@ -67,8 +67,8 @@ Please be aware some game support was deprecated. See the notes field for more i
 | MADDEN 23    | PC           | 0%           | NO PROFILE      |
 | MADDEN 24    | PC           | 0%           | NO PROFILE      |
 | MADDEN 25    | PC           | 0%           | NO PROFILE      |
-| MADDEN 26    | PC           | 50%          | WORK IN PROGRESS - [Plugin is Open Source](https://github.com/FMTDev/FMT.Madden26Plugin) |
-| MADDEN 27    | PC           | 50%          | READ-ONLY [PRO Edition Only until Full Release] |
+| MADDEN 26    | PC           | 50%          | |
+| MADDEN 27    | PC           | 50%          | |
 | NFS Unbound  | PC           | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-25.17.9240.24186)    |
 | NHL 22       | PS4          | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-25.17.9240.24186)    |
 | NHL 23       | PS4          | 50%          | [Last supported release](https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-25.17.9240.24186)    |
