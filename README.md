@@ -25,8 +25,13 @@ The Frostbite Modding Tool (FMT) is a tool that has been in development since 20
 
 This tool enables you to modify game assets, graphics, font, text and tweak gameplay mechanics to generate mod files to use within the in-built mod manager. It supports the 
 deployments to multiple platforms including PC (with Registry Support for game detection), Playstation 4 (PS4), Playstation 5 (PS5) and Nintento Switch.
+## Special Note about Windows Smart App Control 
 
-Don't forget to star Frostbite Modding Tool on GitHub. Stay updated with the latest releases and enhancements by following the repository and [join the Discord server](https://discord.gg/TmdjJFEGgr).
+FMT is a free, hobby modding project and I do not currently have a code-signing certificate or the budget for one, so Windows Smart App Control's
+VerifiedAndReputableDesktop policy blocks the DLLs when they are loaded. The standalone FMT.exe is unsigned as well, so it would be subject to the same policy. You would need to allow it through manually.
+
+## Special Note about Windows Defender and other Anti Viruses
+Windows Defender will mark the libraries included in Frostbite Modding Tool as malicious (usually wacatac.c) because of the application's ability to alter memory within active processes to enable modding for certain games. You must mark the folder as "safe" to all of your anti viruses.
 
 ## Credits
 - EA Sports & DICE - Without their engine and suite of games, this tool and the addiction to modding them wouldnt exist. Many thanks to all those who develop it and Frostbite!
